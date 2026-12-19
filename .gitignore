@@ -1,3 +1,6 @@
 # Lokale Arbeitskopie der NUI (nur für Screenshots, nicht veröffentlichen)
 _nui/
 node_modules/
+
+# Aufnahme-Skripte (lokale Pfade, nur fuer mich)
+_werkzeuge/
